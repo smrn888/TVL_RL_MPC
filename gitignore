@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Trained models & checkpoints (large binary files)
+checkpoints*/
+checkpoints_*/
+*.zip
+*.pkl
+
+# Logs
+*.csv
+!results/*.csv
+tb_logs*/
+tensorboard*/
+events.out.tfevents.*
+*.npz
+
+# LaTeX artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Figures & PDFs (generated outputs)
+TensorBoard*.pdf
+
+# Office documents
+*.docx
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Virtual environments
+venv/
+env/
+.env

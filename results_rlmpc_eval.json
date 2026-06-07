@@ -1,0 +1,19 @@
+{
+  "method": "Proposed RL-TVL-MPC (v17)",
+  "model_path": "rl_mpc_v16_seed0_sac",
+  "curriculum": 8,
+  "n_episodes": 200,
+  "seed": 42,
+  "survival_rate": 0.955,
+  "survival_pct": 95.5,
+  "mean_reward": 2042.5396456995536,
+  "std_reward": 742.9302822880804,
+  "mean_ep_length": 493.185,
+  "mean_rmse_rad": 0.14312909877756616,
+  "std_rmse_rad": 0.07613796870969265,
+  "max_phi_mean_deg": 27.199677647263645,
+  "max_phi_max_deg": 46.661193145260874,
+  "solve_time_ms_mean": 17.498803398323368,
+  "solve_time_ms_std": 31.850056901015538,
+  "chattering_proxy": 0.530740685304893
+}
